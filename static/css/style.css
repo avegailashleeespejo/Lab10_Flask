@@ -1,0 +1,105 @@
+body {
+    background-color: #F8F8F8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: #44443B;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: #44443B;
+    padding: 10px;
+}
+
+nav a {
+    color: #EC7A1C;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #FFA500;
+}
+
+header {
+    padding: 10px;
+    background: #9B806E;
+    text-align: center;
+    color: #44443B;
+}
+
+header img {
+    width: 80px;
+    height: auto;
+}
+
+main {
+    max-width: 900px;
+    min-height: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 6px;
+}
+
+form div {
+    margin-bottom: 10px;
+}
+
+.input-field {
+    min-width: 280px;
+    padding: 8px;
+}
+
+.input-label {
+    display: inline-block;
+    min-width: 80px;
+}
+
+button,
+.btn {
+    background-color: #90462C;
+    color: #E6E4E0;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+button:hover,
+.btn:hover {
+    background-color: #EC7A1C;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+}
+
+.flash-message {
+    color: red;
+    font-weight: bold;
+}
+
+.welcome-user {
+    color: #90462C;
+}
+
+.role-tag {
+    color: #F8F8F8;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #9B806E;
+    margin-top: 20px;
+}
